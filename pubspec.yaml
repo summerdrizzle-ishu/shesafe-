@@ -1,0 +1,37 @@
+name: shesafe
+description: A women safety application
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase core
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+  
+  
+
+  # Web versions
+  
+
+
+  # Other packages
+  geolocator: ^10.1.0
+  url_launcher: ^6.2.5
+  permission_handler: ^10.4.0
+  google_maps_flutter: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.3
+
+flutter:
+  uses-material-design: true
